@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EcoHarvest - Sustainable Agriculture & Environmental Conservation">
+    <meta name="keywords" content="agriculture, conservation, sustainable farming, water savings, environment">
+    <title>EcoHarvest | Sustainable Agriculture & Conservation</title>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+        <p>Loading EcoHarvest...</p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>EcoHarvest</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#calculator" class="nav-link">Tools</a></li>
+                <li><a href="#testimonials" class="nav-link">Stories</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         HERO SECTION
+    ======================================== -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-seedling"></i>
+                <span>Sustainable Farming Solutions</span>
+            </div>
+            <h1 class="hero-title">
+                Cultivating a 
+                <span class="highlight">Greener</span> 
+                Future
+            </h1>
+            <p class="hero-subtitle">
+                Empowering farmers worldwide with innovative tools to conserve water, 
+                protect soil health, and build a sustainable agricultural ecosystem.
+            </p>
+            <div class="hero-buttons">
+                <a href="#calculator" class="btn btn-primary">
+                    <i class="fas fa-calculator"></i>
+                    Start Calculating
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <i class="fas fa-play-circle"></i>
+                    Learn More
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-label">Farmers Helped</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="10000">0</span>
+                    <span class="stat-label">Acres Protected</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2000000">0</span>
+                    <span class="stat-label">Gallons Saved</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" onclick="document.getElementById('calculator').scrollIntoView({behavior: 'smooth'})">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ========================================
+         ABOUT SECTION
+    ======================================== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Us</span>
+                <h2 class="section-title">Our Mission & Vision</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">
+                    Bridging the gap between high-yield agriculture and environmental stewardship
+                </p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>EcoHarvest is dedicated to providing farmers with data-driven tools and educational resources to transition to sustainable practices without compromising productivity.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Our Vision</h3>
+                        <p>A world where agriculture thrives in harmony with nature, ensuring food security for future generations while protecting our planet's ecosystems.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Our Values</h3>
+                        <p>Sustainability, Innovation, Community, Transparency, and Environmental Responsibility guide everything we do.</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Sustainable Farming">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-quote-left"></i>
+                                <p>"The best time to plant a tree was 20 years ago. The second best time is now."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="badge-number">5+</span>
+                        <span class="badge-text">Years of Impact</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICES SECTION
+    ======================================== -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">What We Offer</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3>Water Conservation</h3>
+                    <p>Advanced irrigation planning and water usage optimization strategies.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Drip Irrigation Planning</li>
+                        <li><i class="fas fa-check"></i> Water Usage Analytics</li>
+                        <li><i class="fas fa-check"></i> Rainwater Harvesting</li>
+                    </ul>
+                    <a href="#calculator" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card featured">
+                    <div class="featured-badge">Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Soil Health Management</h3>
+                    <p>Comprehensive soil testing and regeneration programs for long-term fertility.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Soil Testing Kits</li>
+                        <li><i class="fas fa-check"></i> Crop Rotation Planning</li>
+                        <li><i class="fas fa-check"></i> Organic Fertilizer Guide</li>
+                    </ul>
+                    <a href="#calculator" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <h3>Climate Adaptation</h3>
+                    <p>Strategies to help farms adapt to changing climate conditions.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Weather Pattern Analysis</li>
+                        <li><i class="fas fa-check"></i> Drought Resistance Planning</li>
+                        <li><i class="fas fa-check"></i> Carbon Footprint Tracking</li>
+                    </ul>
+                    <a href="#calculator" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CALCULATOR SECTION
+    ======================================== -->
+    <section id="calculator" class="calculator-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Interactive Tools</span>
+                <h2 class="section-title">Conservation Calculators</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Calculate your potential environmental impact</p>
+            </div>
+            
+            <div class="calculator-tabs">
+                <button class="tab-btn active" data-tab="water">
+                    <i class="fas fa-tint"></i>
+                    Water Savings
+                </button>
+                <button class="tab-btn" data-tab="carbon">
+                    <i class="fas fa-smog"></i>
+                    Carbon Footprint
+                </button>
+                <button class="tab-btn" data-tab="soil">
+                    <i class="fas fa-layer-group"></i>
+                    Soil Health
+                </button>
+            </div>
+            
+            <div class="calculator-content">
+                <!-- Water Calculator -->
+                <div class="calculator-panel active" id="water-panel">
+                    <div class="calculator-card">
+                        <div class="card-header">
+                            <h3>
+                                <i class="fas fa-tint"></i>
+                                Irrigation Savings Calculator
+                            </h3>
+                            <p>Estimate water savings with drip irrigation</p>
+                        </div>
+                        <form id="water-form" class="calculator-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="water-acres">Farm Size (Acres)</label>
+                                    <input type="number" id="water-acres" placeholder="e.g., 50" min="1" required>
+                                    <span class="error-message">Please enter valid acres (greater than 0)</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="water-crop">Primary Crop</label>
+                                    <select id="water-crop" required>
+                                        <option value="corn">Corn (Maize)</option>
+                                        <option value="wheat">Wheat</option>
+                                        <option value="vegetables">Vegetables</option>
+                                        <option value="cotton">Cotton</option>
+                                        <option value="rice">Rice</option>
+                                        <option value="soybeans">Soybeans</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="water-method">Current Irrigation Method</label>
+                                    <select id="water-method" required>
+                                        <option value="flood">Flood Irrigation</option>
+                                        <option value="sprinkler">Sprinkler System</option>
+                                        <option value="drip">Drip Irrigation</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="water-region">Region</label>
+                                    <select id="water-region" required>
+                                        <option value="arid">Arid/Dry</option>
+                                        <option value="temperate">Temperate</option>
+                                        <option value="tropical">Tropical</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="fas fa-calculator"></i>
+                                Calculate Savings
+                            </button>
+                        </form>
+                        <div class="calculator-result" id="water-result">
+                            <div class="result-header">
+                                <h4>Your Annual Impact</h4>
+                            </div>
+                            <div class="result-grid">
+                                <div class="result-item">
+                                    <i class="fas fa-tint"></i>
+                                    <span class="result-value" id="water-saved">0</span>
+                                    <span class="result-unit">Gallons Saved</span>
+                                </div>
+                                <div class="result-item">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    <span class="result-value" id="money-saved">$0</span>
+                                    <span class="result-unit">Cost Reduction</span>
+                                </div>
+                                <div class="result-item">
+                                    <i class="fas fa-pool"></i>
+                                    <span class="result-value" id="pools-filled">0</span>
+                                    <span class="result-unit">Swimming Pools</span>
+                                </div>
+                            </div>
+                            <div class="result-visualization">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="water-progress"></div>
+                                </div>
+                                <p class="progress-label">Environmental Impact Score</p>
+                            </div>
+                            <button class="btn btn-reset" id="water-reset">
+                                <i class="fas fa-redo"></i>
+                                Reset Calculator
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carbon Calculator -->
+                <div class="calculator-panel" id="carbon-panel">
+                    <div class="calculator-card">
+                        <div class="card-header">
+                            <h3>
+                                <i class="fas fa-smog"></i>
+                                Carbon Footprint Calculator
+                            </h3>
+                            <p>Estimate your farm's carbon emissions</p>
+                        </div>
+                        <form id="carbon-form" class="calculator-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="carbon-acres">Total Farm Acres</label>
+                                    <input type="number" id="carbon-acres" placeholder="e.g., 100" min="1">
+                                    <span class="error-message">Please enter valid acres</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="carbon-livestock">Livestock Count</label>
+                                    <input type="number" id="carbon-livestock" placeholder="e.g., 50" min="0">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="carbon-fuel">Annual Fuel Usage (Gallons)</label>
+                                    <input type="number" id="carbon-fuel" placeholder="e.g., 1000" min="0">
+                                </div>
+                                <div class="form-group">
+                                    <label for="carbon-fertilizer">Fertilizer Usage (Tons)</label>
+                                    <input type="number" id="carbon-fertilizer" placeholder="e.g., 5" min="0">
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="fas fa-calculator"></i>
+                                Calculate Footprint
+                            </button>
+                        </form>
+                        <div class="calculator-result" id="carbon-result">
+                            <div class="result-header">
+                                <h4>Your Carbon Impact</h4>
+                            </div>
+                            <div class="result-grid">
+                                <div class="result-item">
+                                    <i class="fas fa-cloud"></i>
+                                    <span class="result-value" id="carbon-total">0</span>
+                                    <span class="result-unit">Tons CO₂/year</span>
+                                </div>
+                                <div class="result-item">
+                                    <i class="fas fa-tree"></i>
+                                    <span class="result-value" id="trees-needed">0</span>
+                                    <span class="result-unit">Trees to Offset</span>
+                                </div>
+                                <div class="result-item">
+                                    <i class="fas fa-car"></i>
+                                    <span class="result-value" id="cars-equivalent">0</span>
+                                    <span class="result-unit">Cars Equivalent</span>
+                                </div>
+                            </div>
+                            <div class="result-tips" id="carbon-tips">
+                                <h5>Reduction Tips:</h5>
+                                <ul>
+                                    <li>Consider no-till farming practices</li>
+                                    <li>Plant cover crops to sequester carbon</li>
+                                    <li>Optimize fertilizer application</li>
+                                </ul>
+                            </div>
+                            <button class="btn btn-reset" id="carbon-reset">
+                                <i class="fas fa-redo"></i>
+                                Reset Calculator
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Soil Health Quiz -->
+                <div class="calculator-panel" id="soil-panel">
+                    <div class="calculator-card">
+                        <div class="card-header">
+                            <h3>
+                                <i class="fas fa-layer-group"></i>
+                                Soil Health Quiz
+                            </h3>
+                            <p>Assess your soil health practices</p>
+                        </div>
+                        <div class="quiz-container" id="soil-quiz">
+                            <div class="quiz-progress">
+                                <div class="quiz-progress-bar" id="quiz-progress"></div>
+                            </div>
+                            <div class="quiz-question" id="quiz-question">
+                                <h4 id="question-text">Question will appear here</h4>
+                                <div class="quiz-options" id="quiz-options"></div>
+                            </div>
+                            <div class="quiz-result" id="quiz-result">
+                                <div class="score-display">
+                                    <div class="score-circle">
+                                        <span id="score-percentage">0%</span>
+                                    </div>
+                                    <h4>Soil Health Score</h4>
+                                </div>
+                                <div class="score-details" id="score-details"></div>
+                                <button class="btn btn-primary" id="quiz-restart">
+                                    <i class="fas fa-redo"></i>
+                                    Retake Quiz
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Daily Tip -->
+            <div class="daily-tip-section">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="tip-content">
+                        <h4>Daily Conservation Tip</h4>
+                        <p id="daily-tip">Loading tip...</p>
+                    </div>
+                    <button class="tip-refresh" id="tip-refresh" aria-label="Refresh tip">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TESTIMONIALS SECTION
+    ======================================== -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Success Stories</span>
+                <h2 class="section-title">Farmer Testimonials</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"EcoHarvest's water calculator helped me reduce my irrigation costs by 40%. The tools are incredibly accurate and easy to use."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Martinez">
+                        <div class="author-info">
+                            <h5>John Martinez</h5>
+                            <span>Corn Farmer, Iowa</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The soil health quiz opened my eyes to practices I could implement immediately. My crop yield has improved significantly."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Thompson">
+                        <div class="author-info">
+                            <h5>Sarah Thompson</h5>
+                            <span>Vegetable Farmer, California</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Carbon footprint tracking helped me qualify for sustainable farming grants. EcoHarvest is a game-changer for modern agriculture."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Michael Chen">
+                        <div class="author-info">
+                            <h5>Michael Chen</h5>
+                            <span>Wheat Farmer, Kansas</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-nav">
+                <button class="testimonial-prev" id="testimonial-prev" aria-label="Previous testimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="testimonial-next" id="testimonial-next" aria-label="Next testimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CONTACT SECTION
+    ======================================== -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Have questions? We're here to help</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>123 Green Valley Road<br>Agritown, USA 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>support@ecoharvest.org<br>info@ecoharvest.org</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567<br>Mon-Fri 9am-6pm</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name *</label>
+                                <input type="text" id="contact-name" placeholder="John Doe" required>
+                                <span class="error-message">Name is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email Address *</label>
+                                <input type="email" id="contact-email" placeholder="john@example.com" required>
+                                <span class="error-message">Valid email is required</span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-phone">Phone Number</label>
+                                <input type="tel" id="contact-phone" placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject">Subject *</label>
+                                <select id="contact-subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="partnership">Partnership Opportunity</option>
+                                    <option value="feedback">Feedback</option>
+                                </select>
+                                <span class="error-message">Please select a subject</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" rows="5" placeholder="Your message here..." required></textarea>
+                            <span class="error-message">Message is required</span>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="contact-newsletter">
+                                <span>Subscribe to our newsletter for conservation tips</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="contact-submit">
+                            <span class="btn-text">Send Message</span>
+                            <i class="fas fa-spinner fa-spin hidden"></i>
+                        </button>
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         NEWSLETTER SECTION
+    ======================================== -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="newsletter-content">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for the latest conservation tips and farming innovations</p>
+                </div>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#home" class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>EcoHarvest</span>
+                    </a>
+                    <p>Empowering farmers with sustainable solutions for a greener future.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#calculator">Tools</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Research Papers</a></li>
+                        <li><a href="#">Webinars</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Green Valley Road</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>support@ecoharvest.org</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 EcoHarvest Initiative. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         BACK TO TOP BUTTON
+    ======================================== -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ========================================
+         JAVASCRIPT
+    ======================================== -->
+    <script src="script.js"></script>
+</body>
+</html>
